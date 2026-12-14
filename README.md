@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Branded Dark Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,55:396685,100:79ADAD&height=220&section=header&text=Compose%20Article&fontSize=46&fontColor=F0F6FC&fontAlignY=38&desc=Jetpack%20Compose%20%26%20Material%203%20Article%20Screen%20for%20Android&descSize=17&descColor=DCE8EE&descAlignY=60&animation=fadeIn" alt="Compose Article Header" width="100%" />
+<img src="assets/banner.svg" alt="Compose Article Header" width="100%" />
 
 <!-- Stack Badges -->
 <p>
@@ -186,6 +186,6 @@ The repository includes starter local unit and instrumented tests under `app/src
 </p>
 
 <!-- Branded Dark Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,50:396685,100:21384A&height=110&section=footer&text=Compose%20Article%20%E2%80%A2%20Built%20with%20Jetpack%20Compose&fontSize=15&fontColor=F0F6FC&fontAlignY=70" alt="Compose Article Footer" width="100%" />
+<img src="assets/footer.svg" alt="Compose Article Footer" width="100%" />
 
 </div>
